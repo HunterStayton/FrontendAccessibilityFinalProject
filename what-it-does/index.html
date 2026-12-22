@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Hunter Stayton">
+    <meta name="description" content="Purpose and data flow of the HPC monitoring application.">
+    <meta name="keywords" content="HPC, DeepBlizzard, SLURM, Michigan Tech, data visualization">
+    <title>What It Does | DeepBlizzard HPC Visualization</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+    <header id="top">
+        <p class="site-title">DeepBlizzard HPC Data Visualization</p>
+        <p>CS3760 Final Project</p>
+        <nav>
+            <a class="nav_selector" href="../index.html"><span class="fa fa-home" aria-hidden="true"></span> Home</a>
+            <a class="nav_selector" href="../how-it-works/index.html"><span class="fa fa-cogs" aria-hidden="true"></span> How It Works</a>
+            <a class="nav_selector" href="../hpc-information/index.html"><span class="fa fa-server" aria-hidden="true"></span> HPC Information</a>
+            <a class="nav_selector current-page" href="../what-it-does/index.html">What It Does</a>
+            <a class="nav_selector" href="../visualization-features/index.html">Visualization Features</a>
+        </nav>
+    </header>
+    <main class="page-layout">
+        <h1>What It Does</h1>
+        <section>
+            <h2>The Problem We Are Solving</h2>
+            <div class="content-grid">
+                <div>
+                    <p class="placeholder">With the introduction of HPCs out of the way, a problem identified was users logging into the cluster to check the status with this list of commands just to see if there was capacity for a job.
+                        That can be quite taxing for someone to remember and faculty wanted a better solution. Thus our application was born allowing users to check the live status of the cluster, how much of the cluster's resources are already allocated, and historical data.
+                        With that we had three goals in mind: Make it readable for any user technical or not (the user can tell how much of the cluster is available), the history should be easy to query for, and lastly it should be easy to export out (csv/screenshot of a graph).
+                        <br>
+                        With our prior knowledge of react + typescript development that was a clear winner for our stack but the backend was an interesting choice. Most of my experience with RESTful APIs is in C# so I was excited to try using Java instead as our main backend language with springboot.<br>
+                        It's been really fun to learn a new application to a language I've grown quite familiar with.
+                    </p>
+                </div>
+                <div class="image-placeholder">
+                    <img src="../assets/terminal.png" alt="Simple linux terminal with some output">
+                </div>
+            </div>
+            <p class="back-link"><a href="#top">Back to Top</a></p>
+        </section>
+        <section>
+            <h2>From Cluster to Dashboard</h2>
+            <ol class="flow-list">
+                <li><strong>Cluster / SLURM</strong><p class="placeholder">Our API routinely SSH's into the cluster and runs the commands we want to display live (roughly every 5 minutes).</p></li>
+                <li><strong>API / Backend</strong><p class="placeholder">The API shapes that into a json response that our frontend can read and interpret.</p></li>
+                <li><strong>Visualization Frontend</strong><p class="placeholder">Our frontend segments this data into buckets to visualize with a graph. Showing usage, wait time, and user metrics.</p></li>
+            </ol>
+            <p class="back-link"><a href="#top">Back to Top</a></p>
+        </section>
+        <section>
+            <h2>Project Scope</h2>
+            <div class="card-grid">
+                <article class="info-card">
+                    <h3>Intended Users</h3>
+                    <p class="placeholder">Researchers and MTU Computing Faculty that use DeepBlizzard regularly.</p>
+                </article>
+                <article class="info-card">
+                    <h3>My Contributions</h3>
+                    <p class="placeholder">I have been contributing to both the API (Java) and the Frontend (Typescript, React, Bootstrap). I researched quite a bit about Slurm and helped lead my team with following agile methodologies</p>
+                </article>
+                <article class="info-card">
+                    <h3>Limitations</h3>
+                    <p class="placeholder">Currently only DeepBlizzard uses slurm so this doesn't cover all of MTU's HPC, but if installed the others could easily be implemented.</p>
+                </article>
+            </div>
+            <p class="back-link"><a href="#top">Back to Top</a></p>
+        </section>
+        <section>
+            <h2>Next: Visualization Features</h2>
+            <p><a href="../visualization-features/index.html">Explore visualization features</a></p>
+            <p class="back-link"><a href="#top">Back to Top</a></p>
+        </section>
+    </main>
+    <footer>
+        <p>Hunter Stayton | CS3760 Final Project</p>
+        <p><a href="../index.html">Home</a> | <a href="../planning/index.html">Planning</a> | <a href="#top">Back to Top</a></p>
+    </footer>
+</body>
+</html>

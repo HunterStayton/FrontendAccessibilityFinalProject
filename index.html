@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Hunter Stayton">
+    <meta name="description" content="Overview of my MTU senior design project">
+    <meta name="keywords" content="HPC, DeepBlizzard, SLURM, Michigan Tech, data visualization">
+    <title>Home | DeepBlizzard HPC Visualization</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+    <header id="top">
+        <p class="site-title">DeepBlizzard HPC Data Visualization</p>
+        <p>CS3760 Final Project</p>
+        <nav>
+            <a class="nav_selector current-page" href="index.html"><span class="fa fa-home" aria-hidden="true"></span> Home</a>
+            <a class="nav_selector" href="how-it-works/index.html"><span class="fa fa-cogs" aria-hidden="true"></span> How It Works</a>
+            <a class="nav_selector" href="hpc-information/index.html"><span class="fa fa-server" aria-hidden="true"></span> HPC Information</a>
+            <a class="nav_selector" href="what-it-does/index.html">What It Does</a>
+            <a class="nav_selector" href="visualization-features/index.html">Visualization Features</a>
+        </nav>
+    </header>
+    <main class="page-layout">
+        <h1>Home</h1>
+        <section>
+            <h2>About My Senior Design Project</h2>
+            <div class="home-body">
+                <div>
+                    <p>Heading into my last year at MTU, I was enrolled in the class senior design.
+        This two semester long course gives Software Engineering students the opportunity to work as a team and contribute to   
+        a scaled project solving a real world problem. I was fortunate enough and happy to learn that I was apart of a project contributing 
+        to Michigan Tech's own High Performance Computing (HPC) cluster, DeepBlizzard. The goal of my team's project was to build a single pane of glass
+        visualization dashboard for the cluster. This would allow users to view the live status of running jobs and resource usage of the cluster. With another goal 
+        to enable users to view historical data with easy queries and csv export capability. There was an emphasis on translating technical information to understandable
+        data so any user without technical knowledge could view the dashboard and understand the cluster's current capacity. And that might be especially helpful now as someone reading this might not know what a HPC is
+        or what kind of job you could even give a computer. <a href="what-it-does/index.html">(What it does)</a></p>
+                </div>
+                <div class="img-decoration">
+                    <img src="assets/hpc_image.png" alt="A server room with server racks.">
+                </div>
+            </div>
+            <p class="back-link"><a href="#top">Back to Top</a></p>
+        </section>
+        <section>
+            <h2>What Information Did We Need?</h2>
+            <div class="home-body">
+                <div>
+                    <p>The main tool powering our project is slurm an open source cluster management system for linux clusters (like ours!). <a href="https://slurm.schedmd.com/overview.html" target="_blank">Slurm documentation (opens in a new tab)</a></p>
+                    <p>With Slurm we are able to collect both live and historical data with simple commands such as:</p>
+                    <ul class="command-list">
+                        <li>sacct -- Retrieves any historical or active job accouting records, giving states, timestamps, the users, and the requested and allocated resources</li>
+                        <li>squeue -- Returns any running / pending or upcoming jobs</li>
+                        <li>sinfo -N -- Returns individual nodes, their partitions, and associated information</li>
+                    </ul>
+                    <p><a href="how-it-works/index.html">And more!</a> The group used a multitude of the commands slurm has to offer to achieve the seamless query we offer users.</p>
+                </div>
+                <div class="img-decoration">
+                    <img src="assets/slurm.png" alt="Slurm Workload Manager logo.">
+                </div>
+            </div>
+            <p class="back-link"><a href="#top">Back to Top</a></p>
+        </section>
+        <section>
+            <h2>Additional Resources</h2>
+            <p>Other pages/resources I used related to HPCs, MTU's HPC, and more.</p>
+            <ul class="resource-list">
+                <li><a href="https://deepblizzard.research.mtu.edu/" target="_blank">Deep Blizzard website (opens in a new tab)</a></li>
+                <li><a href="https://deepblizzard.research.mtu.edu/get-started/" target="_blank">Getting started with Deep Blizzard (opens in a new tab)</a></li>
+                <li><a href="https://deepblizzard.research.mtu.edu/resources/" target="_blank">Deep Blizzard computing resources (opens in a new tab)</a></li>
+                <li><a href="https://deepblizzard.research.mtu.edu/software/" target="_blank">Deep Blizzard software (opens in a new tab)</a></li>
+                <li><a href="https://slurm.schedmd.com/quickstart.html" target="_blank">SLURM Quick Start User Guide (opens in a new tab)</a></li>
+            </ul>
+            <p class="back-link"><a href="#top">Back to Top</a></p>
+        </section>
+    </main>
+    <footer>
+        <p>Hunter Stayton | CS3760 Final Project</p>
+        <p><a href="index.html">Home</a> | <a href="planning/index.html">Planning</a> | <a href="#top">Back to Top</a></p>
+    </footer>
+</body>
+</html>

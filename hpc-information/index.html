@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Hunter Stayton">
+    <meta name="description" content="Computing resources and research workloads at Michigan Tech.">
+    <meta name="keywords" content="HPC, DeepBlizzard, SLURM, Michigan Tech, data visualization">
+    <title>HPC Information | DeepBlizzard HPC Visualization</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+    <header id="top">
+        <p class="site-title">DeepBlizzard HPC Data Visualization</p>
+        <p>CS3760 Final Project</p>
+        <nav>
+            <a class="nav_selector" href="../index.html"><span class="fa fa-home" aria-hidden="true"></span> Home</a>
+            <a class="nav_selector" href="../how-it-works/index.html"><span class="fa fa-cogs" aria-hidden="true"></span> How It Works</a>
+            <a class="nav_selector current-page" href="../hpc-information/index.html"><span class="fa fa-server" aria-hidden="true"></span> HPC Information</a>
+            <a class="nav_selector" href="../what-it-does/index.html">What It Does</a>
+            <a class="nav_selector" href="../visualization-features/index.html">Visualization Features</a>
+        </nav>
+    </header>
+    <main class="page-layout">
+        <h1>HPC Information</h1>
+        <section>
+            <h2>Michigan Tech's DeepBlizzard Cluster</h2>
+            <div class="content-grid">
+                <div>
+                    <p>DeepBlizzard is Michigan Tech's HPC designed to accelerate scientific research using gpu based computing nodes. The cluster was supported by a National Science Foundation Major Research Instrumentation grant of approximately $432,000. It gives researchers access to a very high amount of computing power difficult to find on your own.</p>
+                    <p>Michigan Tech's published <a href="https://deepblizzard.research.mtu.edu/resources/">resource list</a></p>
+                </div>
+                <div class="image-placeholder">
+                    <img src="../assets/datacenter.png" alt="Racks of computing equipment in a data center.">
+                </div>
+            </div>
+            <p class="back-link"><a href="#top">Back to Top</a></p>
+        </section>
+        <section>
+            <h2>DeepBlizzard Computing Resources</h2>
+            <p>The cluster is divided into partitions, which researchers can select according to the demand of their job. The following are the published configurations for the DeepBlizzard MRI queues.</p>
+            <div class="table-container">
+                <table>
+                    <caption>DeepBlizzard MRI queue hardware (source: <a href="https://deepblizzard.research.mtu.edu/resources/">MTU computing resources</a>)</caption>
+                    <thead>
+                        <tr><th scope="col">Queue</th><th scope="col">Nodes</th><th scope="col">Memory per node</th><th scope="col">GPUs per node</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">mrijobs</th><td>2</td><td>512 GB</td><td>NVIDIA A30</td></tr>
+                        <tr><th scope="row">mrigpu</th><td>7</td><td>512 GB</td><td>4 NVIDIA A100 (80 GB each)</td></tr>
+                        <tr><th scope="row">mrilargemem</th><td>3</td><td>1 TB</td><td>2 NVIDIA A30</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="back-link"><a href="#top">Back to Top</a></p>
+        </section>
+        <section>
+            <h2>Research and Workloads</h2>
+            <p>DeepBlizzard was established to support research across MTU's computer science, chemistry, forestry, mathematics, physics, and engineering departments. There are mutliple examples of workloads that benefit from high amount of resources available from DeepBlizzard.</p>
+            <div class="card-grid">
+                <article class="info-card">
+                    <h3>Machine Learning</h3>
+                    <p>Training neural networks on large sized datasets. GPUs carry out many of these calculations in parallel, this can therefore reduce job time.</p>
+                </article>
+                <article class="info-card">
+                    <h3>Bioinformatics</h3>
+                    <p>Researchers can analyze large biological datasets and compare genetic sequences. The separate bioinformatics queues provide CPU, GPU, memory.</p>
+                </article>
+                <article class="info-card">
+                    <h3>Scientific Simulations</h3>
+                    <p>Researchers in physics, chemistry, and other engineering disciplines can model systems as well as analyze their results without relying on a single personal computer.</p>
+                </article>
+            </div>
+            <p>These workloads are why monitoring the available nodes is valuable to MTU researchers. See <a href="../visualization-features/index.html">Visualization Features</a> to learn how our dashboard presents this information.</p>
+            <p class="back-link"><a href="#top">Back to Top</a></p>
+        </section>
+        <section>
+            <h2>Learn More About DeepBlizzard</h2>
+            <ul class="resource-list">
+                <li><a href="https://deepblizzard.research.mtu.edu/">DeepBlizzard project overview</a></li>
+                <li><a href="https://deepblizzard.research.mtu.edu/resources/" target="_blank">Deep Blizzard resources (opens in a new tab)</a></li>
+                <li><a href="https://deepblizzard.research.mtu.edu/software/" target="_blank">Deep Blizzard software (opens in a new tab)</a></li>
+                <li><a href="https://deepblizzard.research.mtu.edu/get-started/" target="_blank">Deep Blizzard getting started guide (opens in a new tab)</a></li>
+                <li><a href="https://blogs.mtu.edu/computing/2022/08/30/dukka-kc-cs-is-pi-of-432k-nsf-grant-to-fund-high-performance-computing-cluster/" target="_blank">MTU announcement of the NSF grant (opens in a new tab)</a></li>
+            </ul>
+            <p class="back-link"><a href="#top">Back to Top</a></p>
+        </section>
+    </main>
+    <footer>
+        <p>Hunter Stayton | CS3760 Final Project</p>
+        <p><a href="../index.html">Home</a> | <a href="../planning/index.html">Planning</a> | <a href="#top">Back to Top</a></p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,468 @@
+/* boilerplate */
+html {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: #464B50;
+    color: #E3E8EE;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+h1, h2, h3 {
+    color: #FFCD00;
+    line-height: 1.25;
+}
+
+h1 {
+    font-family: "Oswald", Arial, Helvetica, sans-serif;
+    font-size: 32px;
+    margin: 10px 0 20px;
+}
+
+h2 {
+    font-size: 24px;
+    margin: 0 0 15px;
+}
+
+h3 {
+    font-size: 19.2px;
+    margin: 0 0 10px;
+}
+
+p, li, label {
+    font-size: 16px;
+}
+
+p {
+    margin: 0 0 12px;
+}
+
+/* Keep links underlined and distinguish keyboard focus. */
+a:link {
+    color: #E3E8EE;
+    text-decoration: underline;
+}
+
+a:visited {
+    color: #E3E8EE;
+}
+
+a:hover {
+    color: #FFCD00;
+}
+
+a:active {
+    text-decoration: double underline;
+}
+
+a:focus, button:focus, select:focus {
+    outline: 3px solid #FFCD00;
+}
+
+/* Site layout */
+header, footer {
+    background-color: #000000;
+    text-align: center;
+    padding: 15px;
+}
+
+.site-title {
+    font-family: "Oswald", Arial, Helvetica, sans-serif;
+    color: #FFCD00;
+    font-size: 28px;
+    font-weight: bold;
+    line-height: 1.25;
+    margin: 5px 0;
+}
+
+header p, footer p {
+    margin: 5px 0;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.nav_selector {
+    display: inline-block;
+    padding: 8px 15px;
+    background-color: #000000;
+    border: 2px solid #E3E8EE;
+    border-radius: 20px;
+}
+
+.nav_selector.current-page {
+    border-color: #FFCD00;
+    font-weight: bold;
+    color: #FFCD00;
+}
+
+.current-label {
+    font-size: 13.6px;
+}
+
+.page-layout {
+    margin: 0 5%;
+    padding: 15px 0 25px;
+    flex: 1;
+}
+
+section {
+    border-bottom: 1px solid #E3E8EE;
+    padding: 20px 0;
+}
+
+.back-link {
+    font-size: 14.4px;
+    text-align: right;
+    margin: 15px 0 0;
+}
+
+@media (min-width: 720px) and (max-width: 1099px) {
+    .page-layout {
+        margin: 0 7%;
+    }
+}
+
+@media (min-width: 1100px) {
+    .page-layout {
+        margin: 0 10%;
+    }
+
+    .site-title {
+        font-size: 32px;
+    }
+}
+
+/* Reusable components */
+.content-grid, .card-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.info-card, .status-card, .notice-card {
+    padding: 15px;
+    background-color: #000000;
+    border: 1px solid #E3E8EE;
+    border-radius: 8px;
+    min-width: 0;
+}
+
+.status-card {
+    border-left: 5px solid #FFCD00;
+}
+
+.notice-card {
+    border-left: 5px solid #E3E8EE;
+}
+
+.placeholder {
+    font-style: italic;
+}
+
+.image-placeholder {
+    border: 3px dashed #FFCD00;
+    text-align: center;
+    padding: 20px;
+    min-height: 100px;
+    box-sizing: border-box;
+}
+
+.image-placeholder img {
+    max-height: 360px;
+    margin: 0 auto;
+}
+
+.flow-list, .resource-list, .command-list {
+    padding-left: 25px;
+}
+
+.flow-list li, .resource-list li, .command-list li {
+    margin-bottom: 12px;
+}
+
+.flow-list li {
+    border: 1px solid #E3E8EE;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.table-container {
+    overflow: auto;
+}
+
+table {
+    width: 100%;
+    background-color: #000000;
+}
+
+caption {
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+th, td {
+    border: 1px solid #E3E8EE;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    color: #FFCD00;
+}
+
+fieldset {
+    border: 1px solid #E3E8EE;
+    padding: 15px;
+}
+
+legend {
+    font-weight: bold;
+    color: #FFCD00;
+}
+
+label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+select {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+    padding: 10px;
+    font-size: 16px;
+    color: #000000;
+    background-color: #E3E8EE;
+    border: 2px solid #000000;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #FFCD00;
+    color: #000000;
+    border: 2px solid #000000;
+    border-radius: 5px;
+    padding: 10px 15px;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 15px 0;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #E3E8EE;
+}
+
+button:disabled {
+    background-color: #E3E8EE;
+    cursor: default;
+}
+
+/* Medium screens: two-column content when useful. */
+@media (min-width: 720px) and (max-width: 1099px) {
+    .content-grid, .card-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Large screens: three-column card layouts and a wider content grid. */
+@media (min-width: 1100px) {
+    .content-grid {
+        grid-template-columns: 3fr 2fr;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .four-card-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Active feedback button and accessible confirmation. */
+button:active {
+    background-color: #000000;
+    color: #FFCD00;
+    border-color: #FFCD00;
+}
+
+#feedback-result {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Home page */
+/* Home-specific layout, using the same breakpoints as the shared styles. */
+.home-body {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.img-decoration {
+    margin: 0;
+    border: 3px solid #FFCD00;
+    padding: 5px;
+    background-color: #000000;
+}
+
+.home-body img {
+    display: block;
+    width: 100%;
+}
+
+figcaption {
+    font-size: 14.4px;
+    padding: 8px;
+}
+
+@media (min-width: 720px) and (max-width: 1099px) {
+    .home-body {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 1100px) {
+    .home-body {
+        grid-template-columns: 3fr 2fr;
+    }
+}
+
+/* Planning page */
+/* Visual examples of the planned responsive layout and color palette. */
+.wireframe-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.wireframe {
+    margin: 0;
+    border: 2px solid #E3E8EE;
+    padding: 10px;
+    text-align: center;
+    min-width: 0;
+}
+
+.wireframe-header, .wireframe-footer {
+    background-color: #000000;
+    color: #FFCD00;
+    padding: 6px;
+}
+
+.wireframe-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 5px;
+    padding: 5px;
+}
+
+.wireframe-content div {
+    border: 1px solid #E3E8EE;
+    padding: 6px;
+}
+
+.swatch {
+    border: 2px solid #E3E8EE;
+    text-align: center;
+    padding: 25px 10px;
+    font-weight: bold;
+}
+
+.swatch p {
+    margin: 0;
+}
+
+.gold-swatch {
+    background-color: #FFCD00;
+    color: #000000;
+}
+
+.black-swatch {
+    background-color: #000000;
+    color: #E3E8EE;
+}
+
+.gray-swatch {
+    background-color: #464B50;
+    color: #E3E8EE;
+}
+
+.white-swatch {
+    background-color: #E3E8EE;
+    color: #000000;
+}
+
+@media (min-width: 720px) and (max-width: 1099px) {
+    .wireframe-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 1100px) {
+    .wireframe-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+/* Page sections stay stacked; only their internal grids change at each size. */
+.wireframe-section p {
+    font-size: 13.6px;
+    margin: 0 0 4px;
+}
+
+.wireframe-section .wireframe-single,
+.wireframe-section .wireframe-split,
+.wireframe-section .wireframe-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3px;
+    border: none;
+    padding: 0;
+}
+
+.wireframe-section span {
+    display: block;
+    border: 1px solid #E3E8EE;
+    font-size: 12.8px;
+    padding: 3px;
+}
+
+.medium-wireframe .wireframe-split,
+.medium-wireframe .wireframe-cards {
+    grid-template-columns: 1fr 1fr;
+}
+
+.large-wireframe .wireframe-split {
+    grid-template-columns: 3fr 2fr;
+}
+
+.large-wireframe .wireframe-cards {
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.large-wireframe .wireframe-four {
+    grid-template-columns: 1fr 1fr;
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Hunter Stayton">
+    <meta name="description" content="Introduction to HPC cluster architecture and SLURM job scheduling.">
+    <meta name="keywords" content="HPC, DeepBlizzard, SLURM, Michigan Tech, data visualization">
+    <title>How It Works | DeepBlizzard HPC Visualization</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+    <header id="top">
+        <p class="site-title">DeepBlizzard HPC Data Visualization</p>
+        <p>CS3760 Final Project</p>
+        <nav>
+            <a class="nav_selector" href="../index.html"><span class="fa fa-home" aria-hidden="true"></span> Home</a>
+            <a class="nav_selector current-page" href="../how-it-works/index.html"><span class="fa fa-cogs" aria-hidden="true"></span> How It Works </a>
+            <a class="nav_selector" href="../hpc-information/index.html"><span class="fa fa-server" aria-hidden="true"></span> HPC Information</a>
+            <a class="nav_selector" href="../what-it-does/index.html">What It Does</a>
+            <a class="nav_selector" href="../visualization-features/index.html">Visualization Features</a>
+        </nav>
+    </header>
+    <main class="page-layout">
+        <h1>How It Works</h1>
+        <section>
+            <h2>How a Cluster Works</h2>
+            <div class="content-grid">
+                <div>
+                    <p>HPC Clusters are essentially multiple computers working together as one. Individual computers in the cluster are known as nodes to the cluster. This achieved with parallel computing, the cluster is able to divide large and complex tasks or jobs into smaller sub jobs that are distributed and executed at the same time. This allows for faster hardware speeds than the average computer</p>
+                </div>
+                <div class="image-placeholder">
+                    <img src="../assets/hpc-architecture-01.png" alt="System diagram of how High Performance Clusters work">
+                </div>
+            </div>
+            <p class="back-link"><a href="#top">Back to Top</a></p>
+        </section>
+        <section>
+            <h2>Cluster Components</h2>
+            <div class="card-grid">
+                <article class="info-card">
+                    <h3>Login / Submit Nodes</h3>
+                    <p class="placeholder">This is the entry point of the cluster. Users connect here and prepare/check on jobs</p>
+                </article>
+                <article class="info-card">
+                    <h3>Compute Nodes</h3>
+                    <p class="placeholder">This is primarily where jobs are executed</p>
+                </article>
+                <article class="info-card">
+                    <h3>Shared Storage</h3>
+                    <p class="placeholder">The filesystem to the HPC, where generated results, scripts, and datasets might be stored.</p>
+                </article>
+            </div>
+            <p class="back-link"><a href="#top">Back to Top</a></p>
+        </section>
+        <section>
+            <h2>SLURM Job Lifecycle</h2>
+            <ol class="flow-list">
+                <li><strong>Prepare a job script</strong><p class="placeholder">Researcher specifies what program to execute and how much computing power it needs.</p></li>
+                <li><strong>Submit and queue</strong><p class="placeholder">Slurm receives the job script and queues it</p></li>
+                <li><strong>Allocate resources and run</strong><p class="placeholder">Slurm allocates the needed resources and executes the job</p></li>
+                <li><strong>Finish and review output</strong><p class="placeholder">Job can success and output, fail, be cancelled, or time out</p></li>
+            </ol>
+            <p class="back-link"><a href="#top">Back to Top</a></p>
+        </section>
+        <section>
+            <h2>Collecting Job and Node Data</h2>
+            <div class="card-grid">
+                <article class="info-card">
+                    <h3>squeue</h3>
+                    <p class="placeholder">Currently Running Jobs</p>
+                </article>
+                <article class="info-card">
+                    <h3>sacct</h3>
+                    <p class="placeholder">The Job History</p>
+                </article>
+                <article class="info-card">
+                    <h3>sinfo -N</h3>
+                    <p class="placeholder">A Node's Status</p>
+                </article>
+            </div>
+            <p class="back-link"><a href="#top">Back to Top</a></p>
+        </section>
+        <section>
+            <h2>Sources</h2>
+            <ul class="resource-list">
+                <li><a href="https://slurm.schedmd.com/quickstart.html" target="_blank">SLURM Quick Start User Guide (opens in a new tab)</a></li>
+                <li><a href="../what-it-does/index.html">See the application overview</a></li>
+            </ul>
+            <p class="back-link"><a href="#top">Back to Top</a></p>
+        </section>
+    </main>
+    <footer>
+        <p>Hunter Stayton | CS3760 Final Project</p>
+        <p><a href="../index.html">Home</a> | <a href="../planning/index.html">Planning</a> | <a href="#top">Back to Top</a></p>
+    </footer>
+</body>
+</html>

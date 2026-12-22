@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Hunter Stayton">
+    <meta name="description" content="Live and historical visualization features of the monitoring application.">
+    <meta name="keywords" content="HPC, DeepBlizzard, SLURM, Michigan Tech, data visualization">
+    <title>Visualization Features | DeepBlizzard HPC Visualization</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+    <header id="top">
+        <p class="site-title">DeepBlizzard HPC Data Visualization</p>
+        <p>CS3760 Final Project</p>
+        <nav>
+            <a class="nav_selector" href="../index.html"><span class="fa fa-home" aria-hidden="true"></span> Home</a>
+            <a class="nav_selector" href="../how-it-works/index.html"><span class="fa fa-cogs" aria-hidden="true"></span> How It Works</a>
+            <a class="nav_selector" href="../hpc-information/index.html"><span class="fa fa-server" aria-hidden="true"></span> HPC Information</a>
+            <a class="nav_selector" href="../what-it-does/index.html">What It Does</a>
+            <a class="nav_selector current-page" href="../visualization-features/index.html">Visualization Features</a>
+        </nav>
+    </header>
+    <main class="page-layout">
+        <h1>Visualization Features</h1>
+        <section>
+            <h2>Live Monitoring</h2>
+            <div class="content-grid">
+                <div>
+                    <p>And this is our current implementation of the HPC Visualization Dashboard. We still have another semester of development however our MVP is nearly complete and it is fully functional.
+                        The main features at the moment would be the left component that shows the current active status of a cluster and it's current CPU usage. To the right is our historical view, if the user clicks the yellow analyze button
+                        they can adjust the analyisis type as well as the timeframe they'd like to analyze. With that they're able to export the data as a csv or just take a screenshot of the associated generated graph.
+                    </p>
+                </div>
+                <div class="image-placeholder">
+                    <img src="../assets/image.png" alt="Monitoring dashboard displaying live cluster usage and a historical analysis chart.">
+                </div>
+            </div>
+            <p class="back-link"><a href="#top">Back to Top</a></p>
+        </section>
+        <section>
+            <h2>Historical Analysis</h2>
+            <div class="content-grid">
+                <div>
+                    <p>Our historical analysis is actually quite unique. We translated python scripts developed by MTU faculty to typescript, these scripts would generate csv/graph responses to incoming available cluster data it would obtain from running commands.
+                        These scripts really helped speed up our development time as we just needed to extract the math done and apply the fun frontend dependencies we got to use like google graphs and the MUI pi chart component.
+                    </p>
+                </div>
+            </div>
+            <p class="back-link"><a href="#top">Back to Top</a></p>
+        </section>
+        <section>
+            <h2>CSV Export Example</h2>
+            <p>Our dashboard allows users to export historical analysis results as a csv. Each row represents a time interval, and each column represents a metric for that interval. Researchers can open the exported file in a spreadsheet or use the data in their own analysis.</p>
+            <p>The example below shows seven days of job wait-time analysis. Helpful for researchers to identify when they might find a delay.</p>
+            <p><strong>Example data only:</strong></p>
+            <p><a href="../data/example_wait.csv" download>Download the example wait-time CSV</a></p>
+            <div class="table-container">
+                <table>
+                    <caption>Example daily job wait times (minutes)</caption>
+                    <thead>
+                        <tr><th scope="col">Date</th><th scope="col">Jobs</th><th scope="col">Median wait (min)</th><th scope="col">Average wait (min)</th><th scope="col">Maximum wait (min)</th></tr>
+                    </thead>
+                    <tbody id="csv-body">
+                    </tbody>
+                </table>
+            </div>
+            <p id="csv-status" role="status">Loading CSV data...</p>
+            <p class="back-link"><a href="#top">Back to Top</a></p>
+        </section>
+        <section>
+            <h2>Feedback Form</h2>
+            <p>What did you learn from this website? Select the topic you found most useful and rate how helpful the site was. Your response will be displayed below the form for this demonstration; it is not sent or stored.</p>
+            <form id="feedback-form" method="post">
+                <fieldset>
+                    <legend>Website Feedback</legend>
+                    <label for="topic">Which topic was most useful? (required)</label>
+                    <select id="topic" name="topic" required>
+                        <option value="">Select a topic</option>
+                        <option>How It Works</option>
+                        <option>HPC Information</option>
+                        <option>What It Does</option>
+                        <option>Visualization Features</option>
+                    </select>
+                    <label for="rating">How helpful was this website? (required)</label>
+                    <select id="rating" name="rating" required>
+                        <option value="">Select a rating</option>
+                        <option>Very helpful</option>
+                        <option>Somewhat helpful</option>
+                        <option>Not helpful yet</option>
+                    </select>
+                    <label for="major">Are you a software engineering major? (required)</label>
+                    <select id="major" name="major" required>
+                        <option value="">Select</option>
+                        <option>Yes</option>
+                        <option>No</option>
+                    </select>
+                    <button type="submit">Submit Feedback</button>
+                </fieldset>
+            </form>
+            <p id="feedback-result" role="status"></p>
+            <p class="back-link"><a href="#top">Back to Top</a></p>
+        </section>
+    </main>
+    <footer>
+        <p>Hunter Stayton | CS3760 Final Project</p>
+        <p><a href="../index.html">Home</a> | <a href="../planning/index.html">Planning</a> | <a href="#top">Back to Top</a></p>
+    </footer>
+    <script src="../scripts/visualization.js"></script>
+</body>
+</html>
